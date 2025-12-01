@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+pytesseract
+Pillow
+thefuzz
+python-Levenshtein
+pyinstaller
